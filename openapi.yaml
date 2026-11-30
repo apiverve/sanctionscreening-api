@@ -7,7 +7,8 @@ info:
     Security Council Consolidated List, the EU consolidated financial sanctions
     list and the UK Sanctions List. It returns scored JSON matches with the list
     each hit came from, aliases, dates of birth, addresses and sanctions
-    programs so you can decide whether to block or review.
+    programs so you can decide whether to block or review. Automated matching,
+    not a compliance determination.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -36,7 +37,8 @@ paths:
           required: true
           description: >-
             The person or company name to screen (3-300 characters, at most 15
-            words)
+            words). Latin, Cyrillic and Greek are fuzzy-matched; other scripts
+            match native-script list aliases
           example: Banco Nacional de Cuba
         - name: threshold
           in: query

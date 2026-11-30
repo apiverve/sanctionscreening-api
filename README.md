@@ -1,6 +1,6 @@
 # [Sanctions Screening API](https://apiverve.com/marketplace/sanctionscreening?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Sanctions Screening is an OFAC API that checks a person, company or vessel name against the US Treasury OFAC SDN and Consolidated lists, the UN Security Council Consolidated List, the EU consolidated financial sanctions list and the UK Sanctions List. It returns scored JSON matches with the list each hit came from, aliases, dates of birth, addresses and sanctions programs so you can decide whether to block or review.
+Sanctions Screening is an OFAC API that checks a person, company or vessel name against the US Treasury OFAC SDN and Consolidated lists, the UN Security Council Consolidated List, the EU consolidated financial sanctions list and the UK Sanctions List. It returns scored JSON matches with the list each hit came from, aliases, dates of birth, addresses and sanctions programs so you can decide whether to block or review. Automated matching, not a compliance determination.
 
 The Sanctions Screening API provides a simple, reliable way to integrate sanctions screening functionality into your applications. Built for developers who need production-ready sanctions screening capabilities without the complexity of building from scratch.
 

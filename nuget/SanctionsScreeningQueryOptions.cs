@@ -11,7 +11,7 @@ namespace APIVerve.API.SanctionsScreening
     public class SanctionsScreeningQueryOptions
     {
         /// <summary>
-        /// The person or company name to screen (3-300 characters, at most 15 words)
+        /// The person or company name to screen (3-300 characters, at most 15 words). Latin, Cyrillic and Greek are fuzzy-matched; other scripts match native-script list aliases
         /// </summary>
         [JsonProperty("name")]
         public string Name { get; set; }

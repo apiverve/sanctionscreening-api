@@ -1,7 +1,7 @@
 Sanctions Screening API
 ============
 
-Sanctions Screening is an OFAC API that checks a person, company or vessel name against the US Treasury OFAC SDN and Consolidated lists, the UN Security Council Consolidated List, the EU consolidated financial sanctions list and the UK Sanctions List. It returns scored JSON matches with the list each hit came from, aliases, dates of birth, addresses and sanctions programs so you can decide whether to block or review.
+Sanctions Screening is an OFAC API that checks a person, company or vessel name against the US Treasury OFAC SDN and Consolidated lists, the UN Security Council Consolidated List, the EU consolidated financial sanctions list and the UK Sanctions List. It returns scored JSON matches with the list each hit came from, aliases, dates of birth, addresses and sanctions programs so you can decide whether to block or review. Automated matching, not a compliance determination.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.SanctionsScreening.svg)](https://www.nuget.org/packages/APIVerve.API.SanctionsScreening)

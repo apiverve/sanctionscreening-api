@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/sanctionscreening?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [name] (required) - The person or company name to screen (3-300 characters, at most 15 words) [maxLength: 300]
+/// * [name] (required) - The person or company name to screen (3-300 characters, at most 15 words). Latin, Cyrillic and Greek are fuzzy-matched; other scripts match native-script list aliases [maxLength: 300]
 /// * [threshold] - Minimum match score to return, between 0.5 and 1. Lower catches more names but returns more false positives. Values outside the range are clamped to 0.5 or 1
 /// * [limit] - Maximum number of matches to return (1-50; values outside the range are clamped)
 /// * [type] - Restrict screening to one entry type: individual, entity, vessel or aircraft. Any other value is ignored and every type is screened

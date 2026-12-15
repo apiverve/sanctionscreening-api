@@ -57,6 +57,7 @@ class PremiumInfo {
 
 class SanctionscreeningData {
   String? query;
+  dynamic queryTransliterated;
   bool? matched;
   num? matchCount;
   String? verdict;
@@ -68,6 +69,7 @@ class SanctionscreeningData {
 
   SanctionscreeningData({
     this.query,
+    this.queryTransliterated,
     this.matched,
     this.matchCount,
     this.verdict,
@@ -80,6 +82,7 @@ class SanctionscreeningData {
 
   factory SanctionscreeningData.fromJson(Map<String, dynamic> json) => SanctionscreeningData(
       query: json['query'],
+      queryTransliterated: json['queryTransliterated'],
       matched: json['matched'],
       matchCount: json['matchCount'],
       verdict: json['verdict'],

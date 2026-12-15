@@ -76,6 +76,7 @@ $client = new Client(
   "error": null,
   "data": {
     "query": "Banco Nacional de Cuba",
+    "queryTransliterated": null,
     "matched": true,
     "matchCount": 1,
     "verdict": "exact",
@@ -148,50 +149,50 @@ $client = new Client(
     "list": {
       "source": "OFAC SDN",
       "authority": "US Department of the Treasury, Office of Foreign Assets Control",
-      "publishDate": "10/21/2026",
-      "recordCount": 19471,
-      "lastUpdated": "2026-10-22T10:00:41.118Z"
+      "publishDate": "12/08/2026",
+      "recordCount": 19600,
+      "lastUpdated": "2026-12-09T11:00:49.227Z"
     },
     "lists": [
       {
         "code": "ofac_sdn",
         "source": "OFAC SDN",
         "authority": "US Department of the Treasury, Office of Foreign Assets Control",
-        "publishDate": "10/21/2026",
-        "recordCount": 19471,
-        "lastUpdated": "2026-10-22T10:00:41.118Z"
+        "publishDate": "12/08/2026",
+        "recordCount": 19600,
+        "lastUpdated": "2026-12-09T11:00:49.227Z"
       },
       {
         "code": "ofac_cons",
         "source": "OFAC Consolidated (non-SDN)",
         "authority": "US Department of the Treasury, Office of Foreign Assets Control",
-        "publishDate": "10/19/2026",
+        "publishDate": "11/04/2026",
         "recordCount": 486,
-        "lastUpdated": "2026-10-22T10:01:02.540Z"
+        "lastUpdated": "2026-11-05T11:01:05.556Z"
       },
       {
         "code": "un",
         "source": "UN Security Council Consolidated List",
         "authority": "United Nations Security Council",
-        "publishDate": "2026-10-21",
-        "recordCount": 1010,
-        "lastUpdated": "2026-10-22T10:01:09.876Z"
+        "publishDate": "2026-12-09",
+        "recordCount": 1008,
+        "lastUpdated": "2026-12-09T11:00:56.141Z"
       },
       {
         "code": "eu",
         "source": "EU Consolidated Financial Sanctions List",
         "authority": "European Union (European Commission, Financial Sanctions Files)",
-        "publishDate": "2026-10-15",
-        "recordCount": 6234,
-        "lastUpdated": "2026-10-22T10:01:31.204Z"
+        "publishDate": "2026-12-07",
+        "recordCount": 6447,
+        "lastUpdated": "2026-12-08T11:01:04.761Z"
       },
       {
         "code": "uk",
         "source": "UK Sanctions List",
         "authority": "UK Foreign, Commonwealth & Development Office",
-        "publishDate": "2026-10-16",
-        "recordCount": 6408,
-        "lastUpdated": "2026-10-22T10:01:52.663Z"
+        "publishDate": "2026-12-07",
+        "recordCount": 6475,
+        "lastUpdated": "2026-12-07T11:01:03.237Z"
       }
     ]
   }

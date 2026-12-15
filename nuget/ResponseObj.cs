@@ -35,6 +35,9 @@ namespace APIVerve.API.SanctionsScreening
         [JsonProperty("query")]
         public string Query { get; set; }
 
+        [JsonProperty("queryTransliterated")]
+        public object QueryTransliterated { get; set; }
+
         [JsonProperty("matched")]
         public bool? Matched { get; set; }
 

@@ -25,15 +25,16 @@ declare module '@apiverve/sanctionscreening' {
 
 
   interface SanctionsScreeningData {
-      query:        null | string;
-      matched:      boolean | null;
-      matchCount:   number | null;
-      verdict:      null | string;
-      topScore:     number | null;
-      results:      Result[];
-      matchedLists: (null | string)[];
-      list:         List;
-      lists:        List[];
+      query:               null | string;
+      queryTransliterated: null;
+      matched:             boolean | null;
+      matchCount:          number | null;
+      verdict:             null | string;
+      topScore:            number | null;
+      results:             Result[];
+      matchedLists:        (null | string)[];
+      list:                List;
+      lists:               List[];
   }
   
   interface List {
